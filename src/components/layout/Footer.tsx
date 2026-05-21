@@ -45,7 +45,7 @@ export default function Footer() {
               </span>
             </Link>
             <p style={{ marginTop: '0.75rem', fontSize: '0.875rem', color: 'var(--color-muted)', maxWidth: '240px', lineHeight: 1.6 }}>
-              Custom websites for businesses that are serious about growth.
+              Custom websites built to grow with your business.
             </p>
           </div>
 

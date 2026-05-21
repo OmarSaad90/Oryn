@@ -61,7 +61,7 @@ export default function Portfolio() {
     <main style={{ paddingTop: '64px' }}>
       <PageSEO
         title="Our Work | Oryn Web Agency Portfolio — Lebanon & Canada"
-        description="Browse Oryn's portfolio of custom-built websites and web apps for businesses in Lebanon and Canada. Real projects, real results — no templates."
+        description="Browse Oryn's portfolio of custom-built websites and web apps for businesses in Lebanon and Canada. Real projects, real results."
         path="/portfolio"
         structuredData={structuredData}
       />

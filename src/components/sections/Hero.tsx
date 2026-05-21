@@ -1,6 +1,67 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import heroImg from '../../assets/ppaconsult.png'
+
+const ROTATING_WORDS = ['business', 'results', 'growth', 'trust'] as const
+
+function RotatingWord() {
+  const [i, setI] = useState(0)
+  const prefersReducedMotion = useReducedMotion()
+
+  useEffect(() => {
+    if (prefersReducedMotion) return
+    const t = setInterval(() => setI(prev => (prev + 1) % ROTATING_WORDS.length), 3000)
+    return () => clearInterval(t)
+  }, [prefersReducedMotion])
+
+  const word = ROTATING_WORDS[i]
+
+  return (
+    <span style={{ display: 'inline-block', position: 'relative', whiteSpace: 'nowrap' }}>
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.span
+          key={word}
+          initial="hidden"
+          animate="visible"
+          exit="exit"
+          variants={{
+            hidden: {},
+            visible: { transition: { staggerChildren: 0.038, delayChildren: 0.04 } },
+            exit: { transition: { staggerChildren: 0.022, staggerDirection: -1 } },
+          }}
+          style={{ display: 'inline-block' }}
+          aria-label={word}
+        >
+          {word.split('').map((char, idx) => (
+            <motion.span
+              key={idx}
+              variants={{
+                hidden: { y: 26, opacity: 0, filter: 'blur(10px)' },
+                visible: {
+                  y: 0,
+                  opacity: 1,
+                  filter: 'blur(0px)',
+                  transition: { duration: 0.52, ease: [0.16, 1, 0.3, 1] },
+                },
+                exit: {
+                  y: -22,
+                  opacity: 0,
+                  filter: 'blur(8px)',
+                  transition: { duration: 0.3, ease: [0.7, 0, 0.84, 0] },
+                },
+              }}
+              style={{ display: 'inline-block', willChange: 'transform, opacity, filter' }}
+              aria-hidden="true"
+            >
+              {char}
+            </motion.span>
+          ))}
+        </motion.span>
+      </AnimatePresence>
+    </span>
+  )
+}
 
 function HeroBackground() {
   return (
@@ -242,7 +303,10 @@ export default function Hero() {
             We build websites
             <br />
             that mean{' '}
-            <span style={{ color: 'var(--color-accent)' }}>business.</span>
+            <span style={{ color: 'var(--color-accent)', display: 'inline-block' }}>
+              <RotatingWord />
+              <span aria-hidden="true">.</span>
+            </span>
           </motion.h1>
 
           <motion.p
@@ -257,8 +321,8 @@ export default function Hero() {
               marginBottom: '2.75rem',
             }}
           >
-            Custom-built for businesses in Lebanon, Canada, and globally.
-            No templates, no shortcuts. Only work that converts.
+            Custom-built for businesses in Lebanon, Canada, and beyond.
+            Made for your brand. Built to convert.
           </motion.p>
 
           <motion.div

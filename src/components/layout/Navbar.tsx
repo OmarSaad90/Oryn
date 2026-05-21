@@ -62,7 +62,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '2.5rem' }} className="hidden md:flex">
+          <div className="hidden md:flex" style={{ alignItems: 'center', gap: '2.5rem' }}>
             {links.map(({ label, to }) => {
               const active = location.pathname === to
               return (
@@ -79,7 +79,7 @@ export default function Navbar() {
           {/* Hamburger */}
           <button
             onClick={() => setOpen(o => !o)}
-            className="md:hidden"
+            className="flex md:hidden"
             aria-label={open ? 'Close menu' : 'Open menu'}
             style={{
               background: 'none',
@@ -87,7 +87,6 @@ export default function Navbar() {
               cursor: 'pointer',
               padding: '8px',
               color: 'var(--color-foreground)',
-              display: 'flex',
               flexDirection: 'column',
               gap: '5px',
               width: '36px',

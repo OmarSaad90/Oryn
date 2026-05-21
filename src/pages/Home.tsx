@@ -3,6 +3,7 @@ import ServicesHome from '../components/sections/ServicesHome'
 import WhyOryn from '../components/sections/WhyOryn'
 import ClientStrip from '../components/sections/ClientStrip'
 import SelectedWork from '../components/sections/SelectedWork'
+import Process from '../components/sections/Process'
 import BottomCTA from '../components/sections/BottomCTA'
 import PageSEO from '../components/seo/PageSEO'
 
@@ -61,7 +62,7 @@ export default function Home() {
     <main>
       <PageSEO
         title="Oryn | Web Agency Lebanon — Custom Websites That Convert"
-        description="Oryn is a Lebanese web agency building custom websites, e-commerce stores, and web apps for businesses in Lebanon, Canada, and globally. No templates. Built to convert."
+        description="Oryn is a Lebanese web agency building custom websites, e-commerce stores, and web apps for businesses in Lebanon, Canada, and globally. Made for your brand. Built to convert."
         path="/"
         structuredData={structuredData}
       />
@@ -70,6 +71,7 @@ export default function Home() {
       <SelectedWork />
       <ClientStrip />
       <WhyOryn />
+      <Process />
       <BottomCTA />
     </main>
   )

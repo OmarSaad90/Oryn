@@ -59,7 +59,7 @@ const services = [
     number: '02',
     name: 'E-commerce Solutions',
     icon: IconBag,
-    description: 'Online stores built to sell. Fast, secure, designed around the way your customers actually shop, not a recycled Shopify theme.',
+    description: 'Online stores built to sell. Fast, secure, and designed around the way your customers actually shop.',
   },
   {
     number: '03',
@@ -71,13 +71,13 @@ const services = [
     number: '04',
     name: 'Custom Web Applications',
     icon: IconCode,
-    description: "When off-the-shelf doesn't cut it. Internal tools, client portals, booking systems, built precisely for the way your team works.",
+    description: 'Internal tools, client portals, booking systems. All built around the way your team actually works.',
   },
   {
     number: '05',
     name: 'Maintenance & Support',
     icon: IconWrench,
-    description: "Your site, always on. Updates, performance monitoring, security patches, and a person you can actually reach when something needs fixing.",
+    description: "Your site, always on. Updates, performance monitoring, security patches, and someone to call when something needs attention.",
   },
 ]
 

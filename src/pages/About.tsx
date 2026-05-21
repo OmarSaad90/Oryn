@@ -157,17 +157,17 @@ function IconLink() {
 const values = [
   {
     label: 'Quality over volume',
-    body: 'We take on fewer projects so each one gets the attention it deserves. Every detail is considered, not delegated.',
+    body: 'We take on fewer projects so each one gets the attention it deserves. Every detail is considered.',
     Icon: IconDiamond,
   },
   {
     label: 'Built to last',
-    body: 'No shortcuts, no templates. Every site is custom and built to grow with your business long after launch.',
+    body: 'Every site is custom-built to grow with your business long after launch.',
     Icon: IconLayers,
   },
   {
-    label: 'Partners, not vendors',
-    body: 'We stay involved after launch. Your success is the measure of ours, not the invoice date.',
+    label: 'In it for the long run',
+    body: 'We stay involved after launch. Your success is the measure of ours.',
     Icon: IconLink,
   },
 ]
@@ -260,13 +260,13 @@ export default function About() {
               </h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-muted)', lineHeight: 1.75 }}>
-                  Oryn is a web agency founded in 2024, based in Lebanon, serving clients internationally. We built it because the same problem kept appearing: businesses spending real money on websites that looked borrowed from a theme library, indistinct, forgettable, and disconnected from the brand they had spent years building.
+                  Oryn is a web agency founded in 2024, based in Lebanon, serving clients internationally. We started it for businesses that want their website to feel like the rest of their brand. Built with the same care they put into everything else.
                 </p>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-muted)', lineHeight: 1.75 }}>
-                  The alternative we offer is straightforward: a custom-built site, made by people who care about the craft, delivered on time, and supported after launch. No hand-offs, no overhead, no disappearing act.
+                  What we offer is straightforward. A custom-built site, made by people who care about the craft, delivered on time, and supported after launch. Same team, start to finish.
                 </p>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-muted)', lineHeight: 1.75 }}>
-                  We work with consulting firms, construction companies, professional platforms, and service businesses where a website is not decoration but infrastructure. If yours needs to work, let's talk.
+                  We work with consulting firms, construction companies, professional platforms, and service businesses where a website does real work. If yours needs to pull its weight, let's talk.
                 </p>
               </div>
             </div>

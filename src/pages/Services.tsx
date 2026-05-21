@@ -31,7 +31,7 @@ const services = [
   {
     number: '01',
     name: 'Web Design & Development',
-    description: 'A website built for your business, not borrowed from a theme library. We design and develop everything from scratch: structure, typography, interactions, and code, so the result is entirely yours.',
+    description: 'A website built from scratch for your business. We design and develop everything: structure, typography, interactions, and code. The result is entirely yours.',
     deliverables: ['Custom design', 'Responsive development', 'Performance optimisation', 'CMS integration', 'Deployment'],
   },
   {
@@ -43,19 +43,19 @@ const services = [
   {
     number: '03',
     name: 'Corporate Sites',
-    description: 'Your corporate site is often the first serious look a prospect gets at your company. We build sites that communicate competence clearly: no filler, no stock-photo handshakes, just credibility.',
+    description: 'Your corporate site is often the first serious look a prospect gets at your company. We build sites that communicate competence clearly, with real content and design that earns trust.',
     deliverables: ['Brand-aligned design', 'Team & leadership pages', 'Services overview', 'Contact & inquiry forms', 'SEO structure'],
   },
   {
     number: '04',
     name: 'Custom Web Applications',
-    description: "When a plugin or platform won't do the job, we build the thing from the ground up. Internal tools, client portals, booking engines, certificate systems, all purpose-built for the way your business actually runs.",
+    description: "When you need something a plugin can't deliver, we build it from the ground up. Internal tools, client portals, booking engines, certificate systems, all purpose-built for the way your business runs.",
     deliverables: ['Requirements scoping', 'UI/UX design', 'Frontend & backend development', 'Database design', 'Testing & handoff'],
   },
   {
     number: '05',
     name: 'Maintenance & Support',
-    description: 'Websites need care. We provide ongoing support so your site stays fast, secure, and up to date. When something needs fixing, you reach a person who knows your site, not a helpdesk ticket queue.',
+    description: 'Websites need care. We provide ongoing support so your site stays fast, secure, and up to date. When something needs attention, you reach a person who knows your site.',
     deliverables: ['Content updates', 'Security patches', 'Performance monitoring', 'Hosting management', 'Priority support'],
   },
   {

@@ -30,17 +30,17 @@ function IconShield() {
 const pillars = [
   {
     headline: 'Delivered on schedule.',
-    sub: 'No vague timelines, no missed deadlines. A clear scope, a clear date, and the work to back it up.',
+    sub: 'A clear scope, a clear date, and the work to back it up.',
     Icon: IconClock,
   },
   {
     headline: 'Custom-built.',
-    sub: "Every project starts from scratch. Your brand isn't a theme; your site shouldn't be either.",
+    sub: 'Every project starts from scratch. Designed around your brand and built to fit.',
     Icon: IconPen,
   },
   {
     headline: 'Support that stays.',
-    sub: "After launch, we're still there. Updates, fixes, improvements. Not handed off to a ticket queue.",
+    sub: "After launch, we're still there. Updates, fixes, improvements, all handled by the same people who built it.",
     Icon: IconShield,
   },
 ]
